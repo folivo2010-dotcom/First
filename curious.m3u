@@ -1,0 +1,439 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", RT En Ingles
+https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", RT En Español
+https://rt-esp.rttv.com/dvr/rtesp/playlist_1600Kb.m3u8
+
+#EXTINF:-1 tvg-id="null" tvg-logo="noimage.png" group-title="Groups", CUBA |  CUBAVISION
+http://mega22.xyz:8080/live/Pitowama/AbxnggZUy3/2251.m3u8
+
+#EXTINF:-1 tvg-id="cubavisioninternational.pa" tvg-logo="noimg.png" group-title="Groups", CUBA | CVI
+http://mega22.xyz:8080/live/Pitowama/AbxnggZUy3/98557.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", CGTN (China En Ingles)
+https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", CGTN  (China En Español)
+https://espanol-livews.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CGTNDocumentary.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/CGTN_Documentary_logo.png/400px-CGTN_Documentary_logo.png" group-title="Groups", CGTN Documentary
+https://mn-nl.mncdn.com/dogusdyg_drone/cgtn/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-logo="https://i.imgur.com/JHv0WxM.png" group-title="Groups", CGTN Documentary (1080p)
+https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+
+#EXTINF:-1 tvg-id="Telesur.ve@HD" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="Groups", Telesur HD (1080p)
+https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="http://193.70.86.92/chlogo/logo/tv/hh/hispan_tv.png" group-title="Groups", HISPAN TV  (Iran En Español)
+https://live.presstv.ir/hls/hispantv_5_482/index.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="http://193.70.86.92/chlogo/logo/tv/pp/press_tv.png" group-title="Groups", PRESS TV (Iran En Ingles)
+https://live.presstv.ir/hls/presstv_5_482/index.m3u8
+
+#EXTINF:-1 tvg-id="UNWebTV.us@SD" tvg-logo="https://i.imgur.com/UcAwBep.png" group-title="Groups", UN Web TV (540p)
+https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
+
+#EXTINF:-1 tvg-id="Telemicro.do@SD" tvg-logo="https://i.imgur.com/WhgySAk.png" group-title="Groups", Telemicro
+http://190.122.104.210:5080/LiveApp/streams/telemicrolocal5.m3u8
+
+#EXTINF:-1 tvg-id="RD | Telemicro Internacional HD" tvg-logo="http://mediastreamz.ddns.net:80/images/CMHw8OeMB4Y7QUeWiqMCOGPjYxsRHYUxsQCPqnABhhq9QYeBqP_TU7--TuQr3xMKtpqFeigMPWm6DKh-Wz6Fe-3ayJIH0eb6OrVhSmFpNY9dc1L9c590lxUoJctVNW-gkqY0HksWPUAqCw3rlV6eGQ.png" group-title="Groups", RD | Telemicro Internacional HD
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M88fBky3w_jAZJc0lMSgDJHM/ts
+
+#EXTINF:-1 tvg-id="ColorVision.do@SD" tvg-logo="https://i.imgur.com/rkgWToA.jpg" group-title="Groups", Color Vision
+http://190.122.104.210:5080/LiveApp/streams/cvision1.m3u8
+
+#EXTINF:-1 tvg-id="Super7FM HD" tvg-logo="http://icomplay.net:80/images/ES-ZnjfvvGBS-v8DriSJrKkgT3zZLiMAGOsN4w--cgxe9d7duhXEtRkbpaFAWgHMYpRe_iC1uYSjVhj9SB7rGDO8rmkYlCDhgMYVY4aDSlRnlQdX7SQ9G7sJfz7q9WD79xkpKt-GS5iOe1FnAxBlgd7msMY6QdMXDLWT5HvR0eMPll_SX1Pq7TqXQf2IBbor.jpeg" group-title="Groups", Super7FM HD
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8yvKpfSBm1_HzwBwlgfvoBQ/ts
+
+#EXTINF:-1 tvg-id="Digital15.do@SD" tvg-logo="https://i.imgur.com/v3mkmZa.png" group-title="Groups", Digital 15
+http://190.122.104.210:5080/LiveApp/streams/Di15.m3u8
+
+#EXTINF:-1 tvg-id="TELE SISTEMA CANAL 9" tvg-logo="http://mediastreamz.ddns.net:80/images/CMHw8OeMB4Y7QUeWiqMCOGPjYxsRHYUxsQCPqnABhhq9QYeBqP_TU7--TuQr3xMKLt994zs4punTPTWkivFLUQWQiiDOgwChzROwPYwiNAWkWFr4T7Cs8zSjEP81KNl_aBNkgA38iTU3QC1KyJjdWA.png" group-title="Groups", TELE SISTEMA CANAL 9
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M87Ytt4ma1oVayZzDqkjvVZU/ts
+
+#EXTINF:-1 tvg-id="Telenord8.do@SD" tvg-logo="https://i.imgur.com/1Ei0kB8.png" group-title="Groups", Telenord 8
+https://fox.hostlagarto.com:8081/telenord8/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Telenord10.do@SD" tvg-logo="https://i.imgur.com/1Ei0kB8.png" group-title="Groups", Telenord 10
+https://fox.hostlagarto.com:8081/telenord10/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Telenord12.do@SD" tvg-logo="https://i.imgur.com/o7EzEsV.png" group-title="Groups", Telenord 12
+https://fox.hostlagarto.com:8081/telenord12/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Telesantodomingo.do@SD" tvg-logo="https://i.imgur.com/rI8c5UM.png" group-title="Groups", Telesantodomingo
+https://vdopanel.jlahozconsulting.com:3769/live/santodomingolive.m3u8
+
+#EXTINF:-1 tvg-id="RD | TELEMICRO" tvg-logo="http://mediastreamz.ddns.net:80/images/CMHw8OeMB4Y7QUeWiqMCOGPjYxsRHYUxsQCPqnABhhq9QYeBqP_TU7--TuQr3xMKtpqFeigMPWm6DKh-Wz6Fe-3ayJIH0eb6OrVhSmFpNY9dc1L9c590lxUoJctVNW-gkqY0HksWPUAqCw3rlV6eGQ.png" group-title="Groups", RD | TELEMICRO
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M85kj0mMlA9RwNO2RhzjWRcI/ts
+
+#EXTINF:-1 tvg-id="RD | Teleuniverso 29" tvg-logo="http://mediastreamz.ddns.net:80/images/CMHw8OeMB4Y7QUeWiqMCOGPjYxsRHYUxsQCPqnABhhq9QYeBqP_TU7--TuQr3xMKwCceO0ZSn1hzvMxV6i1aCF1PigcCdrWAe2ty1pR3DZLLfJ_pin7ub7qeQKTxQltUyvvx2U_b_uZngvoitUDGLDUxfTKudOFxdGDz7n9xqsU.png" group-title="Groups", RD | Teleuniverso 29
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M88WFqwpnG2L1H7Wn8JQSAwg/ts
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", CANAL 21 (Capital 21) MX
+https://s5.mexside.net:1936/respaldo/respaldo/chunklist_w406888367.m3u8
+
+
+#EXTINF:-1 tvg-id="CineSony.us@SD" tvg-logo="https://i.imgur.com/bZWoDTg.png" group-title="Groups", Cine Sony (720p)
+https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CineAdrenalina.us@SD" tvg-logo="https://i.imgur.com/njCKaMv.png" group-title="Groups", Cine adrenalina
+https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8
+
+#EXTINF:-1 tvg-id="News12NewYork.us@SD" tvg-logo="https://i.imgur.com/Ez7qAZP.png" group-title="Groups", News 12 New York
+https://aegis-cloudfront-1.tubi.video/97fbb992-c212-4164-8406-abb6f731e517/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", Soy Plancha
+https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", Romance Latino
+https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="CA SPORTSNET EAST" tvg-logo="http://mediastreamz.ddns.net:80/images/LfnYFOOP4YB6h79NeC_7EZnGANM5pPhe5qHKkLpEk_6V4md3KpS8lu38oYxF9ffFheyVp58Hn0-k_gywHWfejsrdd0ZNoF_CCIfA9BZ5EKg.png" group-title="Groups", CA SPORTSNET EAST
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8-tASakoeCbRfpvwMhQYVIk/ts
+
+#EXTINF:-1 tvg-id="CA SPORTSNET ONE" tvg-logo="https://i.ya-webdesign.com/images/sports-net-one-logo-png-9.png" group-title="Groups", CA SPORTSNET ONE
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8wmCHw5p5Y9uXfIB5fMgYvA/ts
+
+#EXTINF:-1 tvg-id="CUBA// CUBAVISION" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU76L-MkY970yMdrJjYEVhpzfwI14Lp0m_rGWDP6pBGuPI.png" group-title="Groups", CUBA// CUBAVISION
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M830r7lJZnD__4Rk3qKnwjhY/ts
+
+#EXTINF:-1 tvg-id="CUBA// Cubavision Internacional CVI //" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU76-wPya_gq4trIwJ-CD1EuQQeiHHUNRFb4cN9k-ZZtIc.png" group-title="Groups", CUBA// Cubavision Internacional CVI //
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M88koVZmUVc8Xcas4Ld8tuWE/ts
+
+#EXTINF:-1 tvg-id="CUBA | CUBAVISION INTERNACIONAL" tvg-logo="http://mediastreamz.ddns.net:80/images/CMHw8OeMB4Y7QUeWiqMCOKq9-tXk0wQIJHxtre6kANoK7yYvBSA_ep1tdsACuahF5OM9VS61N1cBOnHlNMmNG-5aWAvGSGrXrELwbr9OWDXi8_cqfamsHwEgY5fsZdV_rq8lK723jlymBnTrjkXH4A.png" group-title="Groups", CUBA | CUBAVISION INTERNACIONAL
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M819M533wE-GyjQaAO10kfhk/ts
+
+#EXTINF:-1 tvg-id="CUBA| CUBAVISION" tvg-logo="http://mediastreamz.ddns.net:80/images/CMHw8OeMB4Y7QUeWiqMCOKq9-tXk0wQIJHxtre6kANoK7yYvBSA_ep1tdsACuahFaSjuhNcVAYFug0QnxMQ-iAv2mkQ_Akd4fsdvdWRAKhlzkE1rDsd1qV5hcPWYabZ98KOrXBPeF6Cbf-YYSadoUg.png" group-title="Groups", CUBA| CUBAVISION
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M84ZIf94h_rzJLaiIIfTTPBk/ts
+
+#EXTINF:-1 tvg-id="RD: Digital 15" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU7_Yy4peh8oaQglduxjmCu0aUqPFLB1cp3vhzOxp86h8n.png" group-title="Groups", RD: Digital 15
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M88nYfbAskRgZ8deYGHk2DDc/ts
+
+#EXTINF:-1 tvg-id="RD: Ready Television  //" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU7wcPMUcH0LAjRsQ7tc9BxX7Id1KBKDOSwuIB9BCelbjK.png" group-title="Groups", RD: Ready Television  //
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8xmY6HhT2anv0zAHG_YHoHQ/ts
+
+#EXTINF:-1 tvg-id="RD: CDN 37" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU7_NxsrArQTp2NlcwzQx-okw.png" group-title="Groups", RD: CDN 37
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M86VPr4xN4-wPeFffKh8xQcE/ts
+
+#EXTINF:-1 tvg-id="RD: COLOR VISION 9" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU7yfo44qqK2NLJJxgv0b-U4yU0YRJunhxlG0bsLubTyor.png" group-title="Groups", RD: COLOR VISION 9
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8wmDLzbaKzeMNWPWVcVT3kM/ts
+
+#EXTINF:-1 tvg-id="RD: TELEMICRO Canal 5" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU76Gosl30onQZAZwJXfY-3M33fq-iH2cAbZp_xQq3JkRl.png" group-title="Groups", RD: TELEMICRO Canal 5
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8-Q8jJ0ji2IwwzWY_lEvGbQ/ts
+
+#EXTINF:-1 tvg-id="RD:  RNN NOTICIAS  //" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU7wsAQ_GMc-GiXzss4-yqRoVtRck0aPliWNc01RhJ7SCA.png" group-title="Groups", RD:  RNN NOTICIAS  //
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M85b36pe-sdNm2fTeRBgRqQw/ts
+
+#EXTINF:-1 tvg-id="ANTENA  7  / ANTENA LATINA / CANAL 7" tvg-logo="noimage.png" group-title="Groups", ANTENA  7  / ANTENA LATINA / CANAL 7
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M87eARnXHGaNBdFNTDPvxE3o/ts
+
+#EXTINF:-1 tvg-id="spectrumsportsnetla.us" tvg-logo="http://mediastreamz.ddns.net:80/images/Kanmk96vTt-hjZj_mC4RcPttLMlmeeoOsTOSXqs4fWWZ_mFdTEoOVZuTRfSFzEO7Dp-U-dG_iEy_2lcTJtOmQk3qehXkARYta3XVGGQTHvipP9LVRYt93KIAoQtLcoMJ.jpg" group-title="Groups", US: Spectrum SportsNet LA Dodgers
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M83KTlVGNXFdagitnWw18sDI/ts
+
+#EXTINF:-1 tvg-id="mlbnetwork.us" tvg-logo="http://mediastreamz.ddns.net:80/images/HM3xx55KZnCUdlPuNC1k2IPJinOlJVnENfBFlS2f8OFtBVMZq2N6kjw47Zs3xSYdXkw-9qxkGpAtbp9KBi7BsQ.png" group-title="Groups", US: MLB Network
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8xLpVPz0aXZdMT5t6KbZRJY/ts
+
+#EXTINF:-1 tvg-id="SpectrumNews1NewYork.us" tvg-logo="http://mediastreamz.ddns.net:80/images/Kanmk96vTt-hjZj_mC4RcPttLMlmeeoOsTOSXqs4fWXm360tfVL4n72DiGcqnmJj_YpV8Fu4A7voryFU7D7PlswFOoxBZDN2Ficv6x2z3QcM1yD5tBdvw40T1jQp3oBfTYARn-fVAAmUswRyBJYyYPr7rH9gfcRwBpvkL2zTrMA.png" group-title="Groups", US: Spectrum News NY1
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M848MgO-SLO0D4kNUd9MUsRM/ts
+
+#EXTINF:-1 tvg-id="SpectrumNews1NewYork.us" tvg-logo="http://mediastreamz.ddns.net:80/images/HM3xx55KZnCUdlPuNC1k2CQmSialG6ZFMmnpVE7A3yrE6GwhFwKgcQ4gBUAs-YzHp8ED1d3ZOvmw05XWZtSVWw.png" group-title="Groups", US: Spectrum News 1
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8xGs4rg93W-Hmjd1gP3Hvj8/ts
+
+#EXTINF:-1 tvg-id="epix.us" tvg-logo="http://mediastreamz.ddns.net:80/images/HM3xx55KZnCUdlPuNC1k2IPJinOlJVnENfBFlS2f8OE_M8VFy-NS8TBGJ_dqtVZbPFJAkM8FgaOxP87f1R9KPA.png" group-title="Groups", US: EPIX
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M86_acSmkSsJVQFClhNefwUI/ts
+
+#EXTINF:-1 tvg-id="epix2.us" tvg-logo="http://mediastreamz.ddns.net:80/images/HM3xx55KZnCUdlPuNC1k2IPJinOlJVnENfBFlS2f8OHtok6RuuDycrYQxZThFMcBWQooqUBKjp05IbmcjUBNVg.png" group-title="Groups", US: EPIX 2
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M83IeMjvO4mpNhxquRHqiBUU/ts
+
+#EXTINF:-1 tvg-id="hbo.us" tvg-logo="http://mediastreamz.ddns.net:80/images/P8OKZXI_0LXr1ngJenS3FN14z_T9yUmXLOq95VUsfbgK2oFN9qXjJYhthf4BuVygojv7XdNpbXq57V98fGRGo3MLOS11Wf_3mg9OoO_vPbC7qadBac0mD8ojIaqz7q7f.jpg" group-title="Groups", US: HBO
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8-v8rKXQ73IVReLrKGFqPgQ/ts
+
+#EXTINF:-1 tvg-id="hbo2.us" tvg-logo="http://mediastreamz.ddns.net:80/images/9OdUCiQsoH3_xwl2-VlAkvClh16K9rAZIN7clbYG-c_m4ep-8Rk_t-yujzFW-GuzAeOX7Er4XdH7Th-elWwpXw.png" group-title="Groups", US: HBO 2
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M867RtdEKEAvKUoyTB2zu-Sw/ts
+
+#EXTINF:-1 tvg-id="hbosignature.us" tvg-logo="http://mediastreamz.ddns.net:80/images/HM3xx55KZnCUdlPuNC1k2CQmSialG6ZFMmnpVE7A3ypkXxL_tJd6ufBoQQJNjV1v.png" group-title="Groups", US: HBO Signature
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8zWbhRJb7daFjkoys6JNtBs/ts
+
+#EXTINF:-1 tvg-id="indieplex.us" tvg-logo="http://mediastreamz.ddns.net:80/images/HM3xx55KZnCUdlPuNC1k2PncQnjvX0UIbf-mXiFDYhh-P7EElwbE1uSADEHmesHHKGm18n7LefQQy5nwOFFnrQ.png" group-title="Groups", US: INDIEPLEX
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M88hxs1KgFJGsb2gac06zH2o/ts
+
+#EXTINF:-1 tvg-id="movieplex.us" tvg-logo="http://mediastreamz.ddns.net:80/images/HM3xx55KZnCUdlPuNC1k2CQmSialG6ZFMmnpVE7A3yrHqG32TF7BVqkY5nfE3EDHdXBx2hx0hPGQeBO2hbOW8A.png" group-title="Groups", US: MOVIEPLEX
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M85GgGNofNZw5ROmvODzUPvQ/ts
+
+#EXTINF:-1 tvg-id="showtime.us" tvg-logo="http://mediastreamz.ddns.net:80/images/HM3xx55KZnCUdlPuNC1k2CQmSialG6ZFMmnpVE7A3yoegDvQd-AzrYMnhiWuztzEoETBzhVrSzlefsQy5wm_pA.png" group-title="Groups", US: Showtime
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8ycGbyVNnJlE64PHjhQi11k/ts
+
+#EXTINF:-1 tvg-id="showtime2.us" tvg-logo="http://mediastreamz.ddns.net:80/images/3g2FPS92DK7Hx76VyFVxC1kUBWI8i6Gg7Ou38GO8z6kKjvXU-fv1NcCx1CduXYIFmNqJVdHi0qMW-YvDy0Kv9A.png" group-title="Groups", US: Showtime 2
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8x_Gyk9h5rh0_fdzLflc-i0/ts
+
+#EXTINF:-1 tvg-id="starz.us" tvg-logo="http://mediastreamz.ddns.net:80/images/HM3xx55KZnCUdlPuNC1k2CQmSialG6ZFMmnpVE7A3yolXJWHyoyq8IPCxaWAG4iGUpNwUM_ECy6s0UmpYlJZaA.png" group-title="Groups", US: Starz
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M86b-tzSSpx6WqiADpZ0w3Ww/ts
+
+#EXTINF:-1 tvg-id="starzcinema.us" tvg-logo="http://mediastreamz.ddns.net:80/images/HM3xx55KZnCUdlPuNC1k2CQmSialG6ZFMmnpVE7A3yo2nG6HG1AQl-CRlxEiIlzMd3-w67ngSampwcEGR-THLA.png" group-title="Groups", US: Starz Cinema
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8zQxO2Cf4Ew35BTQEDd3G-c/ts
+
+#EXTINF:-1 tvg-id="starzencoreaction.us" tvg-logo="http://mediastreamz.ddns.net:80/images/HM3xx55KZnCUdlPuNC1k2CQmSialG6ZFMmnpVE7A3yqFbVB8YLwo1LxCstJC5-XVsDK-9JcTOIhe4mUEXWud6A.png" group-title="Groups", US: Starz Encore Action
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8zv0AtlamXId16Lze9hwMgc/ts
+
+#EXTINF:-1 tvg-id="starzedge.us" tvg-logo="http://mediastreamz.ddns.net:80/images/9OdUCiQsoH3_xwl2-VlAkvClh16K9rAZIN7clbYG-c_m4ep-8Rk_t-yujzFW-GuzwbcSQ182y3yaDjyR_0LCsw.png" group-title="Groups", US: Starz Edge
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M80e8tYdySX0rMRr2Ovu5oC8/ts
+
+#EXTINF:-1 tvg-id="starzencoresuspense.us" tvg-logo="http://mediastreamz.ddns.net:80/images/HM3xx55KZnCUdlPuNC1k2CQmSialG6ZFMmnpVE7A3yog8W5yw326jgI2iW1_UPPr.png" group-title="Groups", US: Starz Encore Suspense
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M88fmycoZO6yJh_IVB8eBfw0/ts
+
+#EXTINF:-1 tvg-id="starzencorewesterns.us" tvg-logo="http://mediastreamz.ddns.net:80/images/HM3xx55KZnCUdlPuNC1k2CQmSialG6ZFMmnpVE7A3yrCPBIhG3UjU6DAq1JNuf3tXqsyGJO5-o5TpByMU817IQ.png" group-title="Groups", US: Starz Encore Westerns
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M81fJ_3D6GtPvtqqIKaWu_EQ/ts
+
+#EXTINF:-1 tvg-id="tmc.us" tvg-logo="http://mediastreamz.ddns.net:80/images/HM3xx55KZnCUdlPuNC1k2CQmSialG6ZFMmnpVE7A3yrBxHz1J1vNKsJtsSXs12WtvMxC-TRg4a3M7TtBKIljdA.png" group-title="Groups", US: The Movie Channel
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8zTFJxPyYGFeEw39dA4ZalU/ts
+
+#EXTINF:-1 tvg-id="tmcxtra.us" tvg-logo="http://mediastreamz.ddns.net:80/images/HM3xx55KZnCUdlPuNC1k2CQmSialG6ZFMmnpVE7A3youzx_tRMy0GZJ8lUOG1uuOKDrDnt4nt545W4XhucXNiQ.png" group-title="Groups", US: The Movie Channel Extra
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M86jHVA5McM8Wh9kkX-j2UAA/ts
+
+#EXTINF:-1 tvg-id="CineMAX.us" tvg-logo="http://mediastreamz.ddns.net:80/images/dsAt8cMDBjbP3mVNdeYR4f-SLWbVwk8cXc3bmxfan6zAt8HR77WZ6t2bRrzE3Def.png" group-title="Groups", MOV | CINEMAX (EAST) - US
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8xAfz9g_B5F9HuRIfRi0sPo/ts
+
+#EXTINF:-1 tvg-id="HBO.us" tvg-logo="http://mediastreamz.ddns.net:80/images/dsAt8cMDBjbP3mVNdeYR4ZAbUhNwR7ltlKx4FMlqoqMY43_stBTv-5yCkYMsU_WF.png" group-title="Groups", MOV | HBO (EAST) - US
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M805BF0u8m4qbhU3pVWN50Eo/ts
+
+#EXTINF:-1 tvg-id="HBO2.us" tvg-logo="http://mediastreamz.ddns.net:80/images/dsAt8cMDBjbP3mVNdeYR4cvA6E0cCHmN2z7G_sP1XJl8nF-LILeDmuFYqorV-dpP.png" group-title="Groups", MOV | HBO 2 (EAST) - US
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M87HYiX5O9LGGqHXL3AwgGYE/ts
+
+#EXTINF:-1 tvg-id="HBOLatino.us" tvg-logo="http://mediastreamz.ddns.net:80/images/dsAt8cMDBjbP3mVNdeYR4c-scQKTXbnjvUJYksDByv9dzO0RPCAzpKVnQA4lrRYZ.png" group-title="Groups", MOV | HBO LATINO (EAST) - LA
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M871WoaKsCDISne8NGo0RhLU/ts
+
+#EXTINF:-1 tvg-id="HBOLatino.us" tvg-logo="http://mediastreamz.ddns.net:80/images/dsAt8cMDBjbP3mVNdeYR4cTldX3Gg_RDK2d265uPImqKGTi2gK0CImx4_3RSdCA5.png" group-title="Groups", MOV | HBO LATINO (WEST) - LA
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M87tq-Bep5-iYuI1ZL_Jq9q4/ts
+
+#EXTINF:-1 tvg-id="TELEMUNDO NEW YORK -FHD-" tvg-logo="http://onerestream.us:80/images/E8KGoSwj2u7k1yTTl5XI6QIw5RHsM5idmSlUbG46URGX8wBLkH5gGJQgakPfOeiMjv24GFspSMTIoQb0M_IM0XcNHKjBbrQpj2OmYkBo9UpaCjvGVniCi-N3L-QFAVJUgxi1cSxIwMOEMjtaXustRjEpP3O1URYTahAoWjGlCEv1aClAV9SNFT2HyPmex0II.png" group-title="Groups", TELEMUNDO NEW YORK -FHD-
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M85WrUuNMjMItYdrp7FUn-OQ/ts
+
+#EXTINF:-1 tvg-id="NY | NewYork  | Telemundo 47 WNJU" tvg-logo="http://mediastreamz.ddns.net:80/images/VUGnRhdwIWukGmDwdOegJHNqiXNNZLjxaNO9Hf7Ps4Lmw0pnEychMqNSbX0EQfcHmo7rBzuXoBWKxp8o3VaKDYMIxjdPia7iF8mezv_PrBLbAcWj424HOblFC3Bzinj5.jpg" group-title="Groups", NY | NewYork  | Telemundo 47 WNJU
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8xV1PWv2RVTGGO5KorCzf04/ts
+
+#EXTINF:-1 tvg-id="TELEMUNDO NEW YORK -HD-" tvg-logo="http://onerestream.us:80/images/E8KGoSwj2u7k1yTTl5XI6QIw5RHsM5idmSlUbG46URGX8wBLkH5gGJQgakPfOeiMjv24GFspSMTIoQb0M_IM0XcNHKjBbrQpj2OmYkBo9UpaCjvGVniCi-N3L-QFAVJUgxi1cSxIwMOEMjtaXustRjEpP3O1URYTahAoWjGlCEv1aClAV9SNFT2HyPmex0II.png" group-title="Groups", TELEMUNDO NEW YORK -HD-
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8xGWU9h4g5lQXgDgtGYG6CY/ts
+
+#EXTINF:-1 tvg-id="LA | UNIVISION NEW YORK NY WXTV - US" tvg-logo="http://mediastreamz.ddns.net:80/images/dsAt8cMDBjbP3mVNdeYR4fsd8RTHMqCeM2rtaYkmqILtq32ZSD5Ms0B5GD6qCE4P.png" group-title="Groups", LA | UNIVISION NEW YORK NY WXTV - US
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8xHCyugLmw-pJs_TRb97SYQ/ts
+
+#EXTINF:-1 tvg-id="Univision East" tvg-logo="http://onerestream.us:80/images/oW1IsvgdrenVrTRuTgQeI1N46RfzFE4nKVtnqTdYJ9DTett3v3ITeehgXd3IA1Y30AmxQgvcdfxaJJdLRoR-_XOliKXZZR2duxyIRjInHq2kEKlhyApe_IfLSsz_Zl1kguSKKwAkalByRTmUXTwmlfnKUjVp28Kg6jy-nMFywOM.png" group-title="Groups", Univision East
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8xKXrTs04QUpHC06UtcPwiw/ts
+
+#EXTINF:-1 tvg-id="unimas68wfut.us" tvg-logo="http://mediastreamz.ddns.net:80/images/CMHw8OeMB4Y7QUeWiqMCOKq9-tXk0wQIJHxtre6kANoK7yYvBSA_ep1tdsACuahFY_qKx_tj2KL4eNSuAgk-NnBiOI9ywR6iPLI2fVtYEf1mLUQ9yOm4Esv4atSUQgAKeQ1Ow-CvxCLIkwLhkUzz9w.png" group-title="Groups", UNIMAS NY
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M81QHvU-qeNAzMnCe1nXg2VI/ts
+
+#EXTINF:-1 tvg-id="unimas68wfut.us" tvg-logo="http://mediastreamz.ddns.net:80/images/CMHw8OeMB4Y7QUeWiqMCOKq9-tXk0wQIJHxtre6kANoK7yYvBSA_ep1tdsACuahFY_qKx_tj2KL4eNSuAgk-NnBiOI9ywR6iPLI2fVtYEf1mLUQ9yOm4Esv4atSUQgAKeQ1Ow-CvxCLIkwLhkUzz9w.png" group-title="Groups", LAT | Unimas NewArk NY HD ®
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8zBRcinAVBd3AcA7ChLVWQY/ts
+
+#EXTINF:-1 tvg-id="unimas69wami.us" tvg-logo="http://mediastreamz.ddns.net:80/images/CMHw8OeMB4Y7QUeWiqMCOKq9-tXk0wQIJHxtre6kANoK7yYvBSA_ep1tdsACuahFY_qKx_tj2KL4eNSuAgk-NnBiOI9ywR6iPLI2fVtYEf1mLUQ9yOm4Esv4atSUQgAKeQ1Ow-CvxCLIkwLhkUzz9w.png" group-title="Groups", LAT| UNIMAS MIAMI HD
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M87XtK7svim5lo7II300n354/ts
+
+#EXTINF:-1 tvg-id="foxwnyw.us" tvg-logo="http://mediastreamz.ddns.net:80/images/fMxTzTwaz3J2diraYkOp64J794Q6wQSPppzMt22_2ccJi_Ip5mv1V1c4yFXnqtbAvEcuiULHVCVvr88dHdfVbztwVeCFkj4XmCwJUtzxHBM.png" group-title="Groups", NY: New York  FOX WNYW
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8xliUiRokDRQqpuQQ3Fpmjo/ts
+
+#EXTINF:-1 tvg-id="NY: New York CW (PIX 11)" tvg-logo="http://mediastreamz.ddns.net:80/images/6thBJKwxeuNAnpgwLgwcmJzb6pWGiANzxDDdI66ORpQmeQQQ4trzmPUerp0AbR7RjZt0pRBUmgkx5-ekHi1h2Q.jpg" group-title="Groups", NY: New York CW (PIX 11)
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M83YnZ_XOrN1uBAJlVbSFqkw/ts
+
+#EXTINF:-1 tvg-id="MLB | New York Mets" tvg-logo="http://mediastreamz.ddns.net:80/images/pxClQC30fSCkojI4TIio_lpxUY-M1T67mmjuC6uBdHuX9ofwek_vTbYAULpo4dwp0Ft1htFJhDc7SP86AAXaCeqjT8nSxD6bEObwUNXH5nxQOssmd1BGgxSTDFcIPa65stUyJoygsvm53zRkEakgM2vX9vlTcmf8osFsot43iV59i0rarwLZ9idwPY0Mx76p1loDpJJdCzOJK1xAhfbWQageTEEp8paUig3EGyG3gso.png" group-title="Groups", MLB | New York Mets
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8yYu7TK1oy_KV6xNsK3OqoI/ts
+
+#EXTINF:-1 tvg-id="MLB | New York Yankees" tvg-logo="http://mediastreamz.ddns.net:80/images/pxClQC30fSCkojI4TIio_lpxUY-M1T67mmjuC6uBdHuX9ofwek_vTbYAULpo4dwp0Ft1htFJhDc7SP86AAXaCeqjT8nSxD6bEObwUNXH5nxQOssmd1BGgxSTDFcIPa65d7m7iJ6OfTu_s5Ig-pSPTgkajq8RgkRVobXp5QO-EuHmiQFxqo04dGmvGvdoL9cyxt6gjhEfdz0NqTc-N67IE1R_sCjUgYhE5ZpKypuvUe8.png" group-title="Groups", MLB | New York Yankees
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M84U6FqyIbHaA8zkbWAyE-pY/ts
+
+#EXTINF:-1 tvg-id="USA NFL Network FHD" tvg-logo="http://mediastreamz.ddns.net:80/images/mt5f4eMtmMqzlsHfZsEyA9lia_EyMcadjUNuAGL1yMAGCRBqORoxj1sRip9p1H5TZNUnLNS8bPtRmFtJlVPN6GRMe2rhghA34hU-ntvkALX0zK-ng_qZQex8C_X6SgiPfZFqNUEMz89IFFtVJMvrNA.png" group-title="Groups", USA NFL Network FHD
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8yb5-be2AXsOvCLvDmq_DDE/ts
+
+#EXTINF:-1 tvg-id="AcentoTV.do@SD" tvg-logo="https://i.imgur.com/jhiZfHf.png" group-title="Groups", Acento TV
+https://acentotv01.streamprolive.com/hls/live.m3u8
+
+#EXTINF:-1 tvg-id="Carivision.do@SD" tvg-logo="https://i.imgur.com/XjGb2UM.png" group-title="Groups", Carivision (1080p) [Geo-blocked]
+https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HermanasMirabalTV.do@SD" tvg-logo="https://i.imgur.com/cbKgcGh.png" group-title="Groups", Hermanas Mirabal TV (720p) [Not 24/7]
+https://fox.hostlagarto.com:8081/hmtv/index.m3u8
+
+#EXTINF:-1 tvg-id="RNN.do@SD" tvg-logo="https://i.imgur.com/12Z9qPw.png" group-title="Groups", RNN (720p) [Not 24/7]
+https://2-fss-2.streamhoster.com/pl_138/206532-6829902-1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TelenewsTV.do@SD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3878-294x165-FFFFFF.jpg" group-title="Groups", Telenews TV
+https://hilandofinotv.essastream.com:3480/live/telenewscanallive.m3u8
+
+#EXTINF:-1 tvg-id="24Horas.es@SD" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" group-title="Groups", Canal 24 Horas (720p)
+https://ztnr.rtve.es/ztnr/1694255.m3u8
+
+#EXTINF:-1 tvg-id="CanalSurNoticias.es@SD" tvg-logo="https://i.imgur.com/A3JscwS.png" group-title="Groups", Canal Sur Noticias
+https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", Canal 6 CdMX
+https://jmp2.uk/plu-652e91fd6208700008dcaf7b.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", CANAL ONCE  MX
+https://vivo.canaloncelive.tv/secureoncedos/oncedigital/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", Canal 14 MX.
+https://s5.mexside.net:1936/canal14/canal14/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", Canal 16 (TV-Migrante)
+https://s5.mexside.net:1936/tvmigrante/tvmigrante/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="NationalIranianCongressTV.us@SD" tvg-logo="https://iraniancongress.com/tv/logo.png" group-title="Groups", National Iranian Congress TV
+https://tv.iraniancongress.com/stream/tv.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", Cine Amor
+https://jmp2.uk/plu-5f5136317aedfb0007016f93.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", Cine Crimen
+https://jmp2.uk/plu-686c1c873ffa5e0c91a85938.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", Cine Estrella
+https://aegis-cloudfront-1.tubi.video/e1921b21-6cd6-4b21-bb46-832cbb74485c/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", Corazón
+https://jmp2.uk/plu-646ccdd0939a5900088a1980.m3u8
+
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="noimage.png" group-title="Groups", Crimen
+https://jmp2.uk/plu-6732499ce40c4a0008bb9894.m3u8
+
+#EXTINF:-1 tvg-id="CANAL DEl SOL | DO" tvg-logo="http://mediastreamz.ddns.net:80/images/CMHw8OeMB4Y7QUeWiqMCOGPjYxsRHYUxsQCPqnABhhq9QYeBqP_TU7--TuQr3xMKzQWmn_5O6N32PVLXgK5IGawfvJJU1ycbZMk6_XEagsw19du83O8QJ6s7dmgK-SuqJC4P99zex2TX15D_aGY1CA.png" group-title="Groups", CANAL DEL SOL | DO
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M85R1_pBINHIso5BWIXfZt8E/ts
+
+#EXTINF:-1 tvg-id="Ahora TV HD" tvg-logo="http://icomplay.net:80/images/ES-ZnjfvvGBS-v8DriSJrKkgT3zZLiMAGOsN4w--cgxe9d7duhXEtRkbpaFAWgHMYpRe_iC1uYSjVhj9SB7rGDO8rmkYlCDhgMYVY4aDSlRnlQdX7SQ9G7sJfz7q9WD79xkpKt-GS5iOe1FnAxBlgd7msMY6QdMXDLWT5HvR0eMPll_SX1Pq7TqXQf2IBbor.jpeg" group-title="Groups", Ahora TV HD
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M812o9gmNUhE0amgs96JXHw4/ts
+
+#EXTINF:-1 tvg-id="CUBA// MULTIVISION MV" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU79X5FbbsYbncqap3jkb55JZHfR8cbTZpucSXFU61dHrq.png" group-title="Groups", CUBA// MULTIVISION MV
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M81XWDadz5G3xcQ5shWNxOlY/ts
+
+#EXTINF:-1 tvg-id="CUBA// EDUCATIVO 1 ICTR" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU74nOv7qYHL8pyyJZ1nzuk5vZgMhPBbGpAbge7G6tPUF9.png" group-title="Groups", CUBA// EDUCATIVO 1 ICTR
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M83icTqNNFUz5Ibdvw7T3bIs/ts
+
+#EXTINF:-1 tvg-id="CUBA| MULTIVISION" tvg-logo="http://mediastreamz.ddns.net:80/images/CMHw8OeMB4Y7QUeWiqMCOKq9-tXk0wQIJHxtre6kANoK7yYvBSA_ep1tdsACuahFN7w6HKox-QpuKIRKROgM-KJs8kYRKSycErICl6TegpC6vlu67bEt-62C1zE9fsY21v2-gQvEo477fSRwGbwdnw.png" group-title="Groups", CUBA| MULTIVISION
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8ywm4QSGzHcLbsGBkbnJpWQ/ts
+
+#EXTINF:-1 tvg-id="XEIPNTDT.mx@SD" tvg-logo="https://i.imgur.com/K0351vF.png" group-title="Groups", Once México (1080p)
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
+
+#EXTINF:-1 tvg-id="abcwabc.us" tvg-logo="http://mediastreamz.ddns.net:80/images/-7oKEATgI6CdWxwKW-B7ixyFAN5YE0tx74lTWUjp0ZW4_7tJEtdLcfp0dF5rfM_T-LFFlRPvbraMpIQwnfn1TAXaGVgrlhZhfKUanjQ_NtM.jpg" group-title="Groups", NY: New York ABC WABC
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M887kbjOUlEuMhSh_49x4E5E/ts
+
+#EXTINF:-1 tvg-id="cbs2wcbs.us" tvg-logo="http://mediastreamz.ddns.net:80/images/XSTNKyrnWJkO-JmgKUOjUpxuO2mVMf91-XAlTxRLVcGZg0eXOur4xinBmJwp7pVuhzeMFjp3jsZCpqOMd53socAn56Yh43ymRRXfen2l6fg.jpg" group-title="Groups", NY: New York CBS  WCBS
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M87Y7tu3uI7ABpKJqp4J8Fx0/ts
+
+#EXTINF:-1 tvg-id="nbcwnbc.us" tvg-logo="http://mediastreamz.ddns.net:80/images/E2_cIKED60coSSxqY4-jJw1khQqxDtXD026XPDY8zeS9-FbD1UIhWCmOXnFJvvc9NQVp9XwyXct6COr28Z03OLn-jHieLbD27bBPj2KrrXo.png" group-title="Groups", NY: New York NBC WNBC
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8--7_8UOgh9gIVZ2drE7xDQ/ts
+
+#EXTINF:-1 tvg-id="WPIX 11 New York" tvg-logo="http://mediastreamz.ddns.net:80/images/XpI5HU3MGFk6c7Tcp324t-0PoitolqwuvlKrkZII7IN0TCZypgZR5_dGbTgcWT-PgkW3UFWoTVnofwVFii-UgNYiYCwW7qW_2Js_qIhI950.png" group-title="Groups", WPIX 11 New York
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8xnr7arszsiiu6vGYjQ4bMc/ts
+
+#EXTINF:-1 tvg-id="Pasiones HD" tvg-logo="http://mediastreamz.ddns.net:80/images/2hEr7ryFPFMbDRKikRbjCQP6UvtfcLNLf4sAIxLFs_IQ6Q4RcFAYjIwDV9z39Y5m9h4d0zMMhzYbQRhlgbINUB_1oZAljljJYpIYK1CH2B_Dh0dguQqrAtPTmLZjRrWVwlBXdmxvod_TtRdAr9pqnKGlEi7WrFoLX7ywdgucS_w.png" group-title="Groups", Pasiones HD
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8xGC9Yl-aQDWoGMAvrZLlKI/ts
+
+#EXTINF:-1 tvg-id="Sony Channel FHD" tvg-logo="http://mediastreamz.ddns.net:80/images/2hEr7ryFPFMbDRKikRbjCQP6UvtfcLNLf4sAIxLFs_IIoVR04mmgo76bhR_fkmmvDmhoZpaZ63UYWAayyevDRh1kuwVWJUtwTbtkB15AGfqTIh8NYOJyEci3MaFKckQfbNjIS49ue_yq_0ooeoAmkPI0W4p5EjyaHEs9f4irNGZPYPIvL6ikDZqV5A8BWUGpfbmC3rYBS9A5K2H-39fcJg.png" group-title="Groups", Sony Channel FHD
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M80Okk92byBCyT4U4vjiRHUU/ts
+
+#EXTINF:-1 tvg-id="USA Network FHD" tvg-logo="noimage.png" group-title="Groups", USA Network FHD
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8yFmap6eKGiLQSYH5reVEbE/ts
+
+#EXTINF:-1 tvg-id="MX A3Cine" tvg-logo="noimage.png" group-title="Groups", MX A3Cine
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8wXBS5YecnQ3ZOW6EcrGLgg/ts
+
+#EXTINF:-1 tvg-id="MX Canal Once" tvg-logo="noimage.png" group-title="Groups", MX Canal Once
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8-HRzxMgaERi6FTeHBs7KS4/ts
+
+#EXTINF:-1 tvg-id="MX LAS ESTRELLAS" tvg-logo="noimage.png" group-title="Groups", MX LAS ESTRELLAS
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M85swJeL-UYy06zfxd8OUFns/ts
+
+#EXTINF:-1 tvg-id="MX De Pelicula Plus" tvg-logo="noimage.png" group-title="Groups", MX De Pelicula Plus
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8xky_03MQlwoO0y2O6eycQs/ts
+
+#EXTINF:-1 tvg-id="MX Europa Europa" tvg-logo="noimage.png" group-title="Groups", MX Europa Europa
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M82XJkzh-O1g9VlgFh9nPSvA/ts
+
+
+
+
+
+
+#EXTINF:-1 tvg-id="CO: Caracol HD ● @" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU76uFOohdsyUaBtweNeCp0hqwg_AKWlshG2pC220rLRKU.png" group-title="Groups", CO: Caracol HD 
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M80FYcG-RyHFc0RnpjOiwjnA/ts
+
+#EXTINF:-1 tvg-id="CO:  Canal Tro 4 //" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU7_aKeZa7a7ir5w3vt-2c2zfnwHlF9vmun5YwrqJptqS1.png" group-title="Groups", CO:  Canal Tro 4 //
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8wLmSAgdSDj3PemScWnA8MM/ts
+
+#EXTINF:-1 tvg-id="CO: Caracol Internacional ● @" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU7zPwEFw6g99xFE2fAdXtQGIO1CbJiPknw-2G25EWWML0.png" group-title="Groups", CO: Caracol Internacional
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8_serQASCTFYEOSHKRXe52I/ts
+
+#EXTINF:-1 tvg-id="CO: RCN ● @" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU77Za3fs9q0oESfYoTZ6ymnw.png" group-title="Groups", CO: RCN
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M87llrmZvGGw5I-EbT6Y2YZg/ts
+
+#EXTINF:-1 tvg-id="CO: Caracol INTE 2 ●" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU76cg2ErR0_Yznc9C2DC1jiVTdGC-aJjwrlpWD30VgTaS.png" group-title="Groups", CO: Caracol INTE 2
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M84WU_cIu-A89TMHShwFAljc/ts
+
+#EXTINF:-1 tvg-id="CO: Canal Capital   //" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU70gwgVHOqc57YI2uXdIKq2RxTQLXjsLGfDsIS7CXYzGB.png" group-title="Groups", CO: Canal Capital   
+
+#EXTINF:-1 tvg-id="CO: RCN + Internacional ●" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU7x_Qy8YUpP_t_Pju7D9SpsU.png" group-title="Groups", CO: RCN + Internacional
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M89sSZun7qoRlfNfftnA2PB4/ts
+
+#EXTINF:-1 tvg-id="CO: CANAL TRECE  //●" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU7wmLeFagxEi7LlYW3iqxe1tXMhwxVT3TMbX_M2dOzHN3.png" group-title="Groups", CO: CANAL TRECE
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8-nhCdAvFlT1AceQ5ZZ2cfQ/ts
+
+#EXTINF:-1 tvg-id="CO:  AMORDISCOS TV● // Musica" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU71zP2rIw4mu3Uvks8zXy1AGnFAVjhqHVQHQXdEh9b6pz.png" group-title="Groups", CO:  AMORDISCOS TV● // Musica
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M852V3KljjxmXH_7vpJWgA3I/ts
+
+#EXTINF:-1 tvg-id="COL:  CineMega" tvg-logo="http://mediastreamz.ddns.net:80/images/ALnDKfDNjF1qUsJlIYoU70PxnmBgdi4ZJlcA8hkE8QNYyXQCCIJ8980uCErvEyyk.png" group-title="Groups", COL:  CineMega
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M82mclOkiNnfArgsLLcrbb_0/ts
+
+#EXTINF:-1 tvg-id="Ecuador: Ecuador TV  HD" tvg-logo="http://mediastreamz.ddns.net:80/images/pxClQC30fSCkojI4TIio_lpxUY-M1T67mmjuC6uBdHsdMrl7Fr2tnH_4ThYNeFD4JIjrMQ4-5Nae_Xw1tb5_P6pM4xntiWAjIGWCZp3UcpE.png" group-title="Groups", Ecuador: Ecuador TV  HD
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8xpXFSDb3_Vfd_r2--g8JBg/ts
+
+#EXTINF:-1 tvg-id="Ecuador: Ecuavisa  HD" tvg-logo="http://mediastreamz.ddns.net:80/images/pxClQC30fSCkojI4TIio_lpxUY-M1T67mmjuC6uBdHsdMrl7Fr2tnH_4ThYNeFD43uyZID1pBkxs7NTBXOfvVKMR_4dagqdK-tCg5BRY-Xc.png" group-title="Groups", Ecuador: Ecuavisa  HD
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M83d1LB3C5_WLbS5Bf4LdSnE/ts
+
+#EXTINF:-1 tvg-id="Ecuador: Ecuavisa Internacional FHD" tvg-logo="http://mediastreamz.ddns.net:80/images/pxClQC30fSCkojI4TIio_lpxUY-M1T67mmjuC6uBdHsdMrl7Fr2tnH_4ThYNeFD43uyZID1pBkxs7NTBXOfvVKMR_4dagqdK-tCg5BRY-Xc.png" group-title="Groups", Ecuador: Ecuavisa Internacional FHD
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8wqsNcs3FFFl7vHGVB7_iVQ/ts
+
+#EXTINF:-1 tvg-id="Ecuador: Gamavision" tvg-logo="http://mediastreamz.ddns.net:80/images/pxClQC30fSCkojI4TIio_lpxUY-M1T67mmjuC6uBdHsdMrl7Fr2tnH_4ThYNeFD4NBH15vy192ulmaVX34fuoG33qCTUV7Y2WXyg28uoSXM.png" group-title="Groups", Ecuador: Gamavision
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M84H8Gw42B9gY1Hdhga5yL6w/ts
+
+#EXTINF:-1 tvg-id="Ecuador: Gamavision  HD" tvg-logo="http://mediastreamz.ddns.net:80/images/pxClQC30fSCkojI4TIio_lpxUY-M1T67mmjuC6uBdHsdMrl7Fr2tnH_4ThYNeFD4NBH15vy192ulmaVX34fuoG33qCTUV7Y2WXyg28uoSXM.png" group-title="Groups", Ecuador: Gamavision  HD
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8_8hVGb-LlU85rTOkN2YJxQ/ts
+
+#EXTINF:-1 tvg-id="ᴱᶜᵘᵃᵈᵒʳ ᴴᴰ | ECUAVISA FHD" tvg-logo="http://mediastreamz.ddns.net:80/images/pxClQC30fSCkojI4TIio_lpxUY-M1T67mmjuC6uBdHtgqFZOPhYSrEcMiokeMQa_7bozVKZFNzMqN01Jy4X87n46P9R6cHp5mZ2WeoGqC3Wsckt3Unc9Vu2Nu_cTlhRVgHoW6ttCz1YkOK_tPnYa8RZRqGYBJu4GiiLXBloj_PA.png" group-title="Groups", ᴱᶜᵘᵃᵈᵒʳ ᴴᴰ | ECUAVISA FHD
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M88GLS9cPOkZhT-7NA8gXqNA/ts
+
+#EXTINF:-1 tvg-id="(ES) (VF) ATRESERIES" tvg-logo="noimage.png" group-title="Groups", (ES) (VF) ATRESERIES
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M88OnGWmWWAJEYOJs26Vg9IE/ts
+
+#EXTINF:-1 tvg-id="(ES) (VF) BE MAD" tvg-logo="noimage.png" group-title="Groups", (ES) (VF) BE MAD
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M86R3tTW0NHyWaStUv3GFfCc/ts
+
+#EXTINF:-1 tvg-id="(ES) (VF) FDF" tvg-logo="noimage.png" group-title="Groups", (ES) (VF) FDF
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M82Cfu-AlhPZbxdDzdMgBf-c/ts
+
+#EXTINF:-1 tvg-id="(ES) (VF) La 1" tvg-logo="noimage.png" group-title="Groups", (ES) (VF) La 1
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M807qLQq_zzo-iWiM4iIpOlU/ts
+
+#EXTINF:-1 tvg-id="(ES) (VF) La 2" tvg-logo="noimage.png" group-title="Groups", (ES) (VF) La 2
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M80NWm6njtS6H4CHBED-Cbdw/ts
+
+#EXTINF:-1 tvg-id="(ES) (VF) Mega" tvg-logo="noimage.png" group-title="Groups", (ES) (VF) Mega
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M81AMg_9TnUn4mnuajmk6yZw/ts
+
+#EXTINF:-1 tvg-id="(ES) (VF) Nat Geo Wild" tvg-logo="noimage.png" group-title="Groups", (ES) (VF) Nat Geo Wild
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8wr0vMXuXVcTIOe6Z_c_Xrg/ts
+
+#EXTINF:-1 tvg-id="(ES) (VF) National Geographic" tvg-logo="noimage.png" group-title="Groups", (ES) (VF) National Geographic
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8xs9lwJIySB6ol6M6HxUVMs/ts
+
+#EXTINF:-1 tvg-id="(ES) (VF) Somos" tvg-logo="noimage.png" group-title="Groups", (ES) (VF) Somos
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M8x2BC4HFuM8QhAd18yamqK8/ts
+
+#EXTINF:-1 tvg-id="(ES) (VF) STAR Channel" tvg-logo="noimage.png" group-title="Groups", (ES) (VF) STAR Channel
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M85pR_09o5tzHfKUvJZPIxv0/ts
+
+#EXTINF:-1 tvg-id="(ES) (VF) TV Chile Internacional" tvg-logo="noimage.png" group-title="Groups", (ES) (VF) TV Chile Internacional
+http://mediastreamz.ddns.net:80/play/5vAATLyMYiThrmpSi70M81hr0x8Mj-5ZGXnwJLP2-fU/ts
+
